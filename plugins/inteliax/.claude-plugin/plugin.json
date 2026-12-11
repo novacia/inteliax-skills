@@ -1,7 +1,7 @@
 {
   "name": "inteliax",
   "displayName": "Inteliax",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Conecta o MCP Inteliax e instala as skills do Inteliax, como a criação de artefatos (dashboards HTML com dados de relatórios).",
   "author": {
     "name": "Inteliax"
@@ -9,5 +9,6 @@
   "homepage": "https://github.com/novacia/inteliax-skills",
   "repository": "https://github.com/novacia/inteliax-skills",
   "privacyPolicyUrl": "https://inteliax.site/politica-de-privacidade/",
+  "license": "MIT",
   "keywords": ["inteliax", "mcp", "artefatos", "dashboard", "relatorios"]
 }

@@ -79,3 +79,7 @@ plugins/inteliax/
 - Uma skill nova fica em `plugins/inteliax/skills/<nome>/SKILL.md`, com `name` e `description` no frontmatter.
 - O contrato dos artefatos (SDK, regras de segurança, exemplos) vem do MCP pelo `get_artifact_guide`; a skill só orienta o passo a passo.
 - Ao alterar o plugin, atualize `version` em `plugins/inteliax/.claude-plugin/plugin.json`.
+
+## Licença
+
+[MIT](LICENSE)
