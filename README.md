@@ -70,6 +70,7 @@ O agente lê o guia de artefatos pelo MCP, cria os relatórios que faltarem, vin
 plugins/inteliax/
   .claude-plugin/plugin.json           manifesto do plugin
   .mcp.json                            MCP Inteliax
+  assets/icon.png                      ícone do plugin
   skills/<nome>/SKILL.md               uma pasta por skill
 ```
 
