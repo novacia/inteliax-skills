@@ -1,0 +1,14 @@
+{
+  "name": "inteliax-skills",
+  "description": "Skills e MCP do Inteliax para agentes de IA",
+  "owner": {
+    "name": "Inteliax"
+  },
+  "plugins": [
+    {
+      "name": "inteliax",
+      "source": "./plugins/inteliax",
+      "description": "Conecta o MCP Inteliax e instala as skills do Inteliax, como a criação de artefatos (dashboards HTML com dados de relatórios)."
+    }
+  ]
+}

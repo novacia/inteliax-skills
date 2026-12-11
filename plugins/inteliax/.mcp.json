@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "inteliax": {
+      "type": "http",
+      "url": "https://mcp.inteliax.com.br"
+    }
+  }
+}
